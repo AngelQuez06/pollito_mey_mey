@@ -2,6 +2,13 @@
 target/
 *.class
 
+# IDE local configs (IntelliJ & Eclipse)
+.idea/
+.settings/
+.classpath
+.project
+*.iml
+
 # Local runtime generated tickets & personal DB backup
 tickets/
 restaurante_backup.db
