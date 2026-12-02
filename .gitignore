@@ -1,0 +1,16 @@
+# Maven & build outputs
+target/
+*.class
+
+# Local runtime generated tickets & personal DB backup
+tickets/
+restaurante_backup.db
+
+# Personal academic document (excluded from repo)
+Proyecto Final POO.pdf
+
+# OS & logs
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
