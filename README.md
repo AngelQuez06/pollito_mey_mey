@@ -107,6 +107,26 @@ mvn test
 
 ---
 
+## Screenshots & Demo
+
+### Self-Service Kiosk (`KioscoView`)
+| Menu & Categories | Customization (Strategy + Decorator) |
+| :---: | :---: |
+| ![Kiosk Menu](docs/screenshots/01_kiosco_menu.png) | ![Dish Customization](docs/screenshots/02_kiosco_personalizar.png) |
+
+| Real-Time Order Tracking (`State`) | Order Ready |
+| :---: | :---: |
+| ![In Preparation](docs/screenshots/05_kiosco_en_preparacion.png) | ![Delivered](docs/screenshots/06_kiosco_entregado.png) |
+
+### Kitchen Monitor (`CocinaView`) & Sales Dashboard (`AdminView`)
+| Kitchen Monitor (`Observer`) | Management Dashboard |
+| :---: | :---: |
+| ![Kitchen Monitor](docs/screenshots/09_cocina_monitor.png) | ![Admin Dashboard](docs/screenshots/10_admin_dashboard.png) |
+
+- **Full Demo Video**: [Watch Demo (`demo_pollito_mey_mey.mp4`)](docs/video/demo_pollito_mey_mey.mp4)
+
+---
+
 ## Database Note
 
 The included `restaurante.db` comes pre-populated with the 18 menu items in `Productos`, while `Ordenes` and `Detalle_Orden` are empty with `AUTOINCREMENT` counters reset so your first order starts at folio `#1`.
