@@ -130,3 +130,19 @@ mvn test
 ## Database Note
 
 The included `restaurante.db` comes pre-populated with the 18 menu items in `Productos`, while `Ordenes` and `Detalle_Orden` are empty with `AUTOINCREMENT` counters reset so your first order starts at folio `#1`.
+
+## Current Limitations & Future Work
+
+- **Order Detail Persistence**: `Detalle_Orden` currently stores the base product ID and quantity; future versions can add columns for unit price paid, applied discounts, and extras (`ExtraQueso`, `AgrandarCombo`) for full item-level auditing.
+- **In-Memory Kitchen Timer**: Order progression (`Pendiente` → `En preparación` → `Entregado`) runs in background threads; if `MainServer` restarts mid-order, active timers are not automatically resumed.
+- **Cumulative Sales Summary**: `generarCorteDeCaja()` reports total historical orders and revenue; adding a date filter would support daily cash-register closing reports.
+- **Network Scope**: TCP communication uses Java object serialization without TLS or deserialization filters, so it is intended for trusted local or LAN environments.
+
+---
+
+## Authors & Context
+
+Developed as the final project for the **Object-Oriented Programming** course (Faculty of Engineering, Universidad La Salle México):
+
+- **Angel Santiago Quezada Tapia** ([@AngelQuez06](https://github.com/AngelQuez06))
+- **Luis Gabriel Buendía Cortés**
